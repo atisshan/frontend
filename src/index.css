@@ -11,3 +11,272 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+.start_page{
+  width:450px;
+  margin:auto;
+  background:rgb(10, 10, 46);
+  height:600px;
+  
+ border-radius:10px;
+
+  
+  margin-top:30px;
+}
+
+.nav_bar{
+  width:100%;
+  height:10%;
+  background:linear-gradient(105deg, #FCA311,rgb(10, 10, 46));
+  border-radius:10px;
+ 
+}
+.page_compartment{
+  display:grid;
+  grid-template-rows: auto;
+  width:100%;
+  margin:auto;
+  height:80%;
+  position:relative;
+}
+
+.Button_holder{
+  align-items:center;
+  width:70%;
+  margin:auto;
+  padding:20px;
+  
+}
+.Button_holder button{
+  align-self: center;
+  padding:10px 40px;
+  border:1px solid #FCA311;
+  background:transparent;
+  color:rgb(200, 200, 255);
+  border-radius:7.5px;
+  font-size:18px;
+  width:100%;
+}
+.Button_holder button:hover{
+  background:#FCA311;
+  transition:all ease-out 0.3s;
+  box-shadow: 4px 0px 0px #FCA311;
+  color:rgb(10, 10, 46);
+  transform: scaleX(1.08);
+}
+.description{
+  width:75%;
+  margin:auto;
+}
+.description h1{
+  color:#FCA311;
+  font-size:40px;
+  text-align:center;
+  font-family: 'Fredoka One', cursive;
+}
+.description p{
+  color:rgb(200, 200, 255);
+  font-weight:lighter;
+  font-size:18px;
+
+}
+.img_div{
+  border-radius:50%;
+  width:150px;
+  height:150px;
+  overflow:hidden;
+  margin: 0 auto;
+
+}
+.img_div img{
+  width:100%;
+  height:100%;
+  object-fit: cover;
+}
+.input_page{
+  width:450px;
+  margin:auto;
+  background:rgb(10, 10, 46);
+  height:600px;
+
+ border-radius:10px;
+  
+  margin-top:30px;
+}
+.input_page button{
+  align-self: center;
+  padding:10px 50px;
+  border:1px solid #FCA311;
+  background:transparent;
+  color:rgb(200, 200, 255);
+  border-radius:7.5px;
+  font-size:18px;
+  display:block;
+  margin-top:10px;
+   font-family: 'Fredoka One', cursive;
+  
+  width:100%;
+  
+}
+.input_page button:hover{
+    background:#FCA311;
+  transition:all ease-out 0.3s;
+  box-shadow: 4px 0px 0px #FCA311;
+  color:rgb(10, 10, 46);
+  transform: scaleX(1.08);
+}
+.input_container{
+  width:75%;
+  height:80%;
+  margin:auto;
+  padding:20px;
+  text-align:center;
+  
+}
+.input_container h2{
+ color:rgb(200, 200, 255);
+  font-size:35px;
+  text-align:left;
+  margin-top:40px;
+  font-family: 'Fredoka One', cursive;
+
+}
+.input_container p{
+
+color:rgb(133, 133, 133);
+font-family: 'Nunito', sans-serif;
+font-weight:lighter;
+text-align:left;
+}
+.input_container input{
+  width:30%;
+  height:20%;
+  border-radius:50%;
+  text-align:center;
+  font-size:20px;
+  box-shadow:2px 2px 9px rgb(200, 200, 255);
+  border:none;
+  margin-top:40px;
+  outline:none;
+
+ 
+ 
+}
+span{
+  color:#FCA311;
+}
+.number_guess{
+  display:flex;
+  justify-content:space-between;
+  margin-top:40px;
+}
+.results_page{
+  width:450px;
+  margin:auto;
+  background:rgb(10, 10, 46);
+  height:600px;
+ 
+ border-radius:10px;
+  display:flex;
+ flex-direction:column;
+  justify-content:space-between;
+  margin-top:30px;
+}
+.correct_results_page{
+   width:75%;
+  height:80%;
+  margin:auto;
+  padding:20px;
+  display:flex;
+ flex-direction:column;
+  justify-content:space-between;
+}
+.correct_results_page h2{
+  color:#FCA311;
+  font-size:35px;
+  text-align:left;
+  margin-top:40px;
+  font-family: 'Fredoka One', cursive;
+}
+
+.results_buttons{
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+}
+.results_buttons button{
+   align-self: center;
+  padding:10px 30px;
+  border:1px solid #FCA311;
+  background:transparent;
+  color:rgb(200, 200, 255);
+  border-radius:7.5px;
+  font-size:14px;
+
+  margin-top:10px;
+  font-family: 'Fredoka One', cursive;
+  
+  
+  
+}
+.results_page button:hover{
+    background:#FCA311;
+  transition:all ease-out 0.3s;
+  box-shadow: 4px 0px 0px #FCA311;
+  color:rgb(10, 10, 46);
+  transform: scaleX(1.08);
+}
+.results_buttons{
+  width:90%;
+  margin:Auto;
+}
+.message{
+  padding-top:30px;
+  text-align:center;
+}
+.para{
+  text-align:left;
+  color:rgb(133, 133, 133);
+}
+
+
+.correct_tag{
+  padding:10px;
+  border-radius:20px;
+  background:rgba(173, 252, 171, 0.15);
+  font-size:10px;
+  width:80px;
+  border:1px solid rgb(144, 255, 177);
+  color:rgb(69, 255, 94);
+  backdrop-filter:blur(10px);
+
+}
+.correct_results_page h2{
+ color:rgb(69, 255, 94);
+  font-size:35px;
+  text-align:left;
+  margin-top:40px;
+  font-family: 'Fredoka One', cursive;
+
+}
+.random{
+   font-family: 'Fredoka One', cursive;
+   padding:15px;
+   width:200px;
+   font-size:18px;
+   font-weight:bold;
+   border-bottom:1px solid rgb(200, 200, 255) ;
+   border-radius:50%;
+   margin:auto;
+   color:#FCA311;
+   
+}
+.hint{
+  color:#FCA311 !important;
+  text-align:center !important;
+  font-family:'Fredoka One', cursive;
+  font-weight:bold !important;
+  font-size:18px;
+
+}
